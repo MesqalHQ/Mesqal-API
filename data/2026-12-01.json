@@ -389,5 +389,13 @@
         }
       ]
     }
+  },
+  {
+    "time": "00:30:45",
+    "financial": null,
+    "pamp": {
+      "error": "Failed to scrape PAMP gold bars",
+      "message": "HTTP 418 reauthentication required"
+    }
   }
 ]
