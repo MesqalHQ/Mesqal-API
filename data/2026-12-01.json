@@ -3315,5 +3315,13 @@
         }
       ]
     }
+  },
+  {
+    "time": "16:30:49",
+    "financial": null,
+    "pamp": {
+      "error": "Failed to scrape PAMP gold bars",
+      "message": "fetch failed"
+    }
   }
 ]
